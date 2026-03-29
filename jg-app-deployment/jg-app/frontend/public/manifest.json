@@ -1,0 +1,18 @@
+{
+  "name": "J&G – Uganda's Messenger",
+  "short_name": "J&G",
+  "description": "Uganda's own messaging app. Chat, call, and share status for 7 days.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0c10",
+  "theme_color": "#f5c518",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "categories": ["social", "communication"],
+  "lang": "en-UG",
+  "dir": "ltr",
+  "scope": "/"
+}
